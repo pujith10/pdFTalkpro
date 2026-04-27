@@ -1,0 +1,41 @@
+:root {
+  --bg: #f6f1e8;
+  --panel: #fffaf2;
+  --ink: #000000;
+  --accent: #b45309;
+  --accent-soft: #fde6c7;
+  --border: #ead9bf;
+}
+
+.stApp {
+  background:
+    radial-gradient(circle at top right, rgba(180, 83, 9, 0.10), transparent 28%),
+    linear-gradient(180deg, #fbf7ef 0%, #f4ead8 100%);
+  color: var(--ink);
+}
+
+/* Force black color for chat output and main body text */
+[data-testid="stChatMessage"] p, 
+[data-testid="stChatMessage"] li,
+.stMarkdown p {
+  color: #000000 !important;
+}
+
+[data-testid="stSidebar"] {
+  background: linear-gradient(180deg, #1f2933 0%, #243b53 100%);
+}
+
+[data-testid="stSidebar"] * {
+  color: #fffaf2;
+}
+
+.block-container {
+  max-width: 1100px;
+}
+
+.pdftalk-hero {
+  padding: 1rem 1.25rem;
+  background: rgba(255, 250, 242, 0.82);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+}
